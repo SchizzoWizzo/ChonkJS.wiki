@@ -64,7 +64,7 @@ ChonkJS.keys(level, 10000, 10000)              // []
 - Trying to get a non-existent pair will return fallback values such as 0, "", [], etc., which can be confused. Make sure to use ChonkJS.has where reading a non-existent key or reading after remove could happen
 - Trying to read a pair via an incorrect type getter will also return fallback values
 - Unloaded chunks will cause setters to return false and getters to give back fallback values. Make sure to use ChonkJS.isLoaded first before any read or write
--Not only overwriting a value is allowed:
+- Not only overwriting a value is allowed:
 
 ```js
 ChonkJS.putInt(level, 0, 0, 'fish', 42)   // true
