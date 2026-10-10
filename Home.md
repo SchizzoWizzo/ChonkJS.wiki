@@ -72,7 +72,7 @@ ChonkJS.putInt(level, 0, 0, 'fish', 99)   // true
 ChonkJS.getInt(level, 0, 0, 'fish')      // 99
 ```
 
-But also type replacing :
+But also complete type and value replacement:
 
 ```js
 ChonkJS.putInt(level, 0, 0, 'bear', 42)           // true
